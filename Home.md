@@ -12,7 +12,7 @@ If you need any help with our plugins, including any questions to ask, any bugs 
 
 # Download & Installation
 ### How to Install
-To install the plugin, [visit our Spigot page](https://www.spigotmc.org/resources/enderscythe.118275/) and hit the big download button. This will download a jar file. Make sure your server is turned off first, and then put that jar file into your server's /plugins folder. After your server is finished starting up, you should be able to find a SpiderSense folder in the /plugins/SpiderSense directory, which contains all of the configuration files and data files for SpiderSense.
+To install the plugin, [visit our Spigot page](https://www.spigotmc.org/resources/spidersense.118609/) and hit the big download button. This will download a jar file. Make sure your server is turned off first, and then put that jar file into your server's /plugins folder. After your server is finished starting up, you should be able to find a SpiderSense folder in the /plugins/SpiderSense directory, which contains all of the configuration files and data files for SpiderSense.
 
 # Dependencies
 **SpiderSense** does not currently require any dependencies. All features will work right out of the box!
